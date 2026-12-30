@@ -1,0 +1,28 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.tmp
+*.bak
+
+# secrets
+.env
+.env.*
+secrets/
+*.pem
+*.key
+
+# media stays off GitHub
+*.mp4
+*.mov
+*.mp3
+*.m4a
+*.wav
+*.jpg
+*.jpeg
+*.png
+*.srt
+*.vtt
+*.ass
+*.zip

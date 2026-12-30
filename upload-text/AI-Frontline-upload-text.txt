@@ -1,0 +1,530 @@
+==================== Deep-Dive-Gemini-English ====================
+
+## Title Options
+1. Google's Gemini 4 Code Was Stolen — What Happens When an AI Lab Gets Hacked? *(recommended)*
+2. Gemini 4 Christmas Hack Explained: Code vs. Model Weights & Are Users Safe?
+3. Inside Google's Dec 29 Gemini 4 Disclosure: Confirmed Facts, Open Questions & AI Lab Security
+
+## Playlist
+AI Deep Dive (AIfrontline)
+
+## Description
+On December 29, 2026, Google disclosed that an outside attacker broke into a standalone cloud testing environment on December 24–25 and copied code from versions of two widely available AI models: Gemini 4 Hydrogen and Gemini 4 Carbon. Alphabet filed an SEC Form 8-K the same day under Item 1.05 (Material Cybersecurity Incidents).
+
+In this AI Deep Dive, I walk through the primary documents in plain English — separating what Google confirmed from what remains unanswered, explaining the crucial difference between model code and model weights, looking at whether everyday users are affected, contrasting this external intrusion with the Linwei Ding insider case, and unpacking how leading AI labs defend frontier models.
+
+### Chapters
+00:00 What Happened Over Christmas
+01:40 Confirmed Facts vs. Open Questions
+03:31 Code vs. Model Weights
+05:36 Are Everyday Users Affected?
+06:59 External Intruders vs. Insider Threats
+08:33 How AI Labs Protect Frontier Models
+10:37 Three Practical Takeaways for You
+
+### Primary Sources
+- Google Security Blog (Heather Adkins & Chris Betz, Dec 29, 2026) — "Unauthorized exfiltration from a testing environment": https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+- Alphabet Inc. SEC Form 8-K, Item 1.05 Material Cybersecurity Incidents (filed Dec 29, 2026): https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm
+- RAND Corporation (May/June 2024) — "Securing AI Model Weights: Preventing Theft and Misuse of Frontier Models" (RR-A2849-1): https://www.rand.org/pubs/research_reports/RRA2849-1.html
+- Google Secure AI Framework (SAIF): https://saif.google/
+- U.S. Department of Justice, N.D. Cal. (Jan 29, 2026) — Former Google Engineer Linwei Ding conviction press release: https://www.justice.gov/usao-ndca/pr/former-google-engineer-found-guilty-economic-espionage-and-theft-confidential-ai
+- KQED (Sept 1, 2026) — Linwei Ding sentencing & August 2026 partial vacatur of espionage counts: https://www.kqed.org/news/12097760/ex-google-engineer-gets-nearly-1-year-for-stealing-ai-secrets
+
+### Footage Credits & Licenses
+All moving footage consists of real-world, non-AI stock video clips licensed under the Coverr Free License (https://coverr.co/license).
+
+### Disclaimer
+This video is for general informational and educational purposes only. It relies on public primary disclosures and stays strictly at a high-level defensive overview.
+
+## Tags
+Google Gemini 4, Gemini 4 hack, Gemini 4 Hydrogen, Gemini 4 Carbon, AI security, model weights vs code, Alphabet SEC 8-K, Google Secure AI Framework, SAIF, RAND Securing AI Model Weights, Linwei Ding, AI Deep Dive, AIfrontline, cybersecurity explained, artificial intelligence news 2026
+
+==================== Deep-Dive-Gemini-Chinese ====================
+
+## 标题
+谷歌 Gemini 4 代码被盗：AI 实验室被入侵，和普通人有什么关系？
+
+## 简介
+今年圣诞节前后，一名外部攻击者进入了谷歌的一个独立云端测试环境，复制走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两个模型的代码。
+
+这期 AI 深度解析，我带你一起看：谷歌到底确认了什么，还有哪些问题没有答案（包括模型权重是否被拿走），代码和模型权重有什么区别，以及 AI 实验室被入侵，对你我这样的普通人意味着什么。最后，我分享三个实用的建议。
+
+我在计算机技术领域工作了四十多年。我学到的一件事是：安全新闻听起来可能很吓人，直到你把事实和猜测分开。
+
+说明：谷歌表示，没有发现用户数据、客户数据或训练数据被访问，也没有发现模型被篡改。谷歌没有要求用户因为这件事采取特别措施。视频中的防护建议是一般性的账号安全习惯，仅供参考。
+
+## 章节
+0:00 圣诞期间发生了什么
+1:50 已确认的事实与未解的问题
+3:54 代码与模型权重
+6:24 普通用户受到影响了吗？
+8:00 外部入侵与内部威胁
+9:38 AI 实验室如何保护前沿模型
+11:59 给你的三个实用建议
+
+## 来源
+- Google 官方博客，Heather Adkins 与 Chris Betz，《Unauthorized exfiltration from a testing environment》（2026年12月29日）：https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+- Alphabet 向美国证券交易委员会提交的 8-K 表格，第 1.05 项（2026年12月29日）：https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm
+- The Verge，Google's Gemini AI code breach is being investigated by the FBI（2026年12月30日）：https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+- THE DECODER，Alphabet calls the Gemini code theft "material"（2026年12月30日）：https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/
+- 兰德公司，《Securing AI Model Weights》（2024）：https://www.rand.org/pubs/research_reports/RRA2849-1.html
+- Google Secure AI Framework（SAIF）：https://saif.google/
+- 美国司法部北加州联邦检察官办公室，前谷歌工程师案判决新闻稿（2026年1月29日）：https://www.justice.gov/usao-ndca/pr/former-google-engineer-found-guilty-economic-espionage-and-theft-confidential-ai
+- KQED，Ex-Google Engineer Gets Nearly 1 Year for Stealing AI Secrets（2026年9月1日）：https://www.kqed.org/news/12097760/ex-google-engineer-gets-nearly-1-year-for-stealing-ai-secrets
+
+我是怎么核对的：以谷歌 12 月 29 日的官方说明为主，再对照 The Verge、THE DECODER、Decrypt、TalkAndroid 等报道。谷歌没有说明权重是否被拿走，视频里也照实说“还不知道”。
+
+## 画面素材与署名
+- Coverr: https://coverr.co/license
+
+## 标签
+谷歌, Gemini 4, Gemini 4 Carbon, Gemini 4 Hydrogen, AI安全, 网络安全, 人工智能, 模型权重, AI深度解析, AIfrontline, Google Gemini code theft, AI security
+
+==================== Deep-Dive-AI-Safety-Lawsuit-English ====================
+
+## Title
+Who Should Check AI Safety Before Release? The Four-State Lawsuit and Seven Sworn Statements
+
+## Description
+On December 16, 2026, the attorneys general of Rhode Island, Kentucky, New Hampshire, and New Mexico sued major AI companies in federal court, asking for independent safety checks before new high-risk AI is trained or released. Declarations filed with the case include sworn statements from seven researchers alleging that OpenAI and Anthropic bent safety rules. These are allegations. OpenAI and Anthropic dispute them, and Reuters said it could not independently verify them.
+
+In this deep dive I walk through the lawsuit, the sworn statements, and both companies' responses, then look at four ways AI safety could be checked before release: company self-review, independent auditors, government testing, and the courts.
+
+I'm Paula. This video is for general viewers, and it treats every claim in the filings as an allegation, not a finding.
+
+Chapters
+0:00 The question
+0:47 The lawsuit
+1:38 What the states want
+2:23 The sworn statements
+3:32 Allegations about OpenAI
+5:18 Allegations about Anthropic
+6:33 What the companies say
+7:35 Who should check?
+10:18 Where this leaves us
+
+Sources
+- Reuters, Jeff Horwitz and Deepa Seetharaman, Dec 28, 2026 (syndicated copy): https://wtbx.com/2026/12/28/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/
+- Rhode Island Attorney General, Dec 16, 2026: https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent
+- BBC News, Dec 16, 2026: https://www.bbc.co.uk/news/articles/c3pw4glkp202o
+- PPC Land, Dec 20, 2026: https://ppc.land/former-openai-and-anthropic-staff-swear-safety-rules-bent-before-launches/
+- Direct Message News, Dec 24, 2026: https://dmnews.com/four-states-ask-a-rhode-island-federal-judge-to-halt-new-high-risk-ai-from-openai-anthropic-google-meta-and-spacex/
+- Center for Democracy and Technology, "Proposals for Third-Party AI Assessment in 2026," Sep 15, 2026: https://cdt.org/insights/proposals-for-third-party-ai-assessment-in-2026/
+- Jones Day on California SB 53, Oct 2025: https://www.jonesday.com/en/insights/2025/10/california-enacts-sb-53-setting-new-standards-for-frontier-ai-safety-disclosures
+- MEFMobile on the August 2024 U.S. AI Safety Institute agreements with OpenAI and Anthropic: https://mefmobile.org/openai-and-anthropic-agreed-to-pre-release-safety-testing-with-the-u-s-ai-safety-institute/
+
+Footage credits (illustrative stock and archival footage; people shown are not the people named in the narration)
+Mixkit, Stock Video Free License: https://mixkit.co/license/
+Coverr, Free License: https://coverr.co/license
+Internet Archive, Prelinger Archives, public domain as marked on each item page:
+- https://archive.org/details/LawandSo1949
+- https://archive.org/details/Usingthe1947
+
+
+## Tags
+AI safety, OpenAI, Anthropic, attorneys general, AI lawsuit, independent evaluation, AI regulation, Rhode Island, sworn declarations, AI Deep Dive, AIfrontline
+
+==================== Deep-Dive-AI-Safety-Lawsuit-Chinese ====================
+
+## 标题
+AI 发布前，谁来检查安全？四个州起诉 AI 公司，七位研究人员的宣誓指控与公司回应
+
+（备选：指控与回应：四个州的 AI 安全诉讼和七份宣誓声明 | 深度解读）
+
+## 说明
+一个非常强大的 AI 系统发布之前，应该由谁来检查它是安全的？开发它的公司、外部审计机构、政府，还是法院？
+
+2026 年 12 月 16 日，罗德岛、肯塔基、新罕布什尔和新墨西哥四个州的总检察长在罗德岛联邦法院起诉多家 AI 公司，要求在独立验证证明新的高风险 AI 合理安全之前，暂停其训练和发布。12 月 28 日，路透社详细报道了七位现任或前任研究人员的宣誓声明。声明中的内容是指控，OpenAI 和 Anthropic 对此提出争议，路透社表示无法独立核实，法院也尚未作出裁决。
+
+这期深度解读带你梳理：诉讼提出了什么、四个州要求什么、声明中有哪些指控、两家公司如何回应，以及公司自查、独立审计、政府测试和法院这几种检查方式各自的长处和短处。
+
+我是 Paula，我在计算机技术领域工作了四十多年。
+
+注意：本片画面均为免费授权的示意素材，画面中的人物并非案件当事人。
+
+## 章节
+00:00 这个问题
+00:55 这起诉讼
+01:50 四个州的诉求
+02:37 宣誓声明
+03:54 关于 OpenAI 的指控
+05:56 关于 Anthropic 的指控
+07:27 公司怎么回应
+08:35 谁来检查
+11:49 这件事留下了什么
+
+## 来源
+- 罗德岛总检察长办公室，2026-12-16：https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent
+- 路透社（经 WTBX 转载），2026-12-28，Jeff Horwitz、Deepa Seetharaman：https://wtbx.com/2026/12/28/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/
+- BBC News，2026-12-16：https://www.bbc.com/news （US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI）
+- Direct Message News，2026-12-24：Four states ask a Rhode Island federal judge to halt new high-risk AI
+- PPC Land，2026-12-20：Former OpenAI and Anthropic staff swear safety rules bent before launches
+- AI Frontier Post，2026-12-29：Seven researchers say, under oath, that OpenAI and Anthropic bent their own safety rules to ship
+- Center for Democracy and Technology，2026-09-15：Proposals for Third-Party AI Assessment in 2026：https://cdt.org/
+- Jones Day，2025-10：California Enacts SB 53：https://www.jonesday.com/en/insights/2025/10/california-enacts-sb-53-setting-new-standards-for-frontier-ai-safety-disclosures
+
+我是怎么核对的：以罗德岛总检察长办公室的新闻稿和路透社报道为准，对照了 BBC、Direct Message News 和 PPC Land 的报道；所有指控都保留为指控，并加入了公司的回应。声明于 12 月 16 日随诉状提交，12 月 28 日是路透社详细报道的日期。
+
+## 素材与授权
+- Mixkit 免费素材，Mixkit Stock Video Free License：https://mixkit.co/license/
+- Coverr 免费素材，Coverr License：https://coverr.co/license
+- 逐条清单见 credits.csv
+- 配音：Microsoft edge-tts，zh-CN-XiaoxiaoNeural（合成语音）
+
+## 标签
+AI安全, 人工智能, OpenAI, Anthropic, AI监管, 独立评估, 州总检察长, 深度解读, AIfrontline, AI safety, AI regulation
+
+==================== Book-Club-Co-Intelligence-English ====================
+
+## Title
+Co-Intelligence by Ethan Mollick: Still Worth Reading in 2026? | AIfrontline Book Club
+
+*(Alternative titles:)*
+- *Ethan Mollick's "Co-Intelligence" Explained for Everyday People (What Holds Up & What Aged)*
+- *Co-Intelligence Book Review: 4 Rules for Working With AI — AIfrontline Book Club #1*
+
+## Playlist
+Book Club
+
+## Description
+Welcome to the first episode of Book Club on AIfrontline! In this series, I look into books and research papers about artificial intelligence and break down what actually matters for everyday life.
+
+Today I'm looking into *Co-Intelligence: Living and Working with AI* by Wharton professor Ethan Mollick (published April 2024 by Portfolio / Penguin Random House). We cover his core ideas — the "alien mind," the Jagged Frontier, Centaurs vs. Cyborgs, and his Four Rules for Co-Intelligence — then look back from late 2026 to see what still holds up, what has aged since the chat-box era, and who should actually read this book.
+
+Chapters
+0:00 Welcome to Book Club
+1:32 The Alien Mind & Jagged Frontier
+4:08 Four Rules of Co-Intelligence
+6:03 Four Roles AI Plays
+8:50 What Holds Up vs. What Aged
+11:06 Who Should Read It?
+
+Book & Public Sources Referenced
+- Ethan Mollick, *Co-Intelligence: Living and Working with AI* (Portfolio / Penguin Random House, April 2, 2024): https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/
+- Ethan Mollick, "Centaurs and Cyborgs on the Jagged Frontier" (*One Useful Thing*, 2023): https://www.oneusefulthing.org/p/centaurs-and-cyborgs-on-the-jagged
+- Fabrizio Dell'Acqua, Edward McFowland III, Ethan Mollick, Hila Lifshitz-Assaf, Katherine Kellogg, Saran Rajendran, Lisa Krayer, François Candelon, and Karim R. Lakhani, "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality" (Harvard Business School / BCG study, 2023; published in *Organization Science*, 2026).
+
+Footage & Media Credits
+- All stock video footage is sourced from Mixkit (https://mixkit.co/free-stock-video/) under the Mixkit Stock Video Free License (https://mixkit.co/license/#sfxFree). Full per-clip source URLs and licenses are logged in `credits.csv`.
+- Narration voice synthesized using Microsoft Edge TTS (`en-US-AvaMultilingualNeural`).
+
+What AI book or research paper should we look into next on Book Club? Let me know in the comments!
+
+## Tags
+AIfrontline, Book Club, Co-Intelligence, Ethan Mollick, AI book review, living and working with AI, Jagged Frontier, Centaurs and Cyborgs, Four Rules of Co-Intelligence, AI for everyday people, artificial intelligence explained, Wharton AI, AI at work, AI in education, AI 2026
+
+==================== Book-Club-Co-Intelligence-Chinese ====================
+
+## 标题（Title）
+《Co-Intelligence》（与AI共同生活与工作）精讲：普通人必看的4条AI原则与“锯齿状边界”｜AIfrontline 读书会 第1期
+
+## 备选标题
+1. 读懂伊桑·莫利克《Co-Intelligence》：2026年底回头看，哪些AI原则依然管用？｜AIfrontline 读书会
+2. 为什么AI有时聪明绝顶、有时犯低级错误？沃顿教授《Co-Intelligence》核心精讲｜Paula 读书会
+
+## 简介（Description）
+大家好，我是 Paula，欢迎来到 AIfrontline 的第一期《读书会》。我在计算机技术领域工作了四十多年，这期节目我们一起拆解沃顿商学院管理学教授伊桑·莫利克（Ethan Mollick）在 2024 年 4 月出版的热门著作《Co-Intelligence: Living and Working with AI》（《与AI共同生活与工作》）。
+
+我们会一起聊清楚：
+- 为什么莫利克把现代 AI 称作“异类心智（Alien Mind）”？
+- 什么是“锯齿状边界（Jagged Frontier）”，以及波士顿咨询公司（BCG）758 名顾问实地研究带来的真实数据；
+- 两种实用的人机协作方式：“半人马（Centaur）”与“赛博格（Cyborg）”；
+- 普通人可以直接上手的“共同智能四条原则”；
+- AI 作为创意伙伴、同事、家教和教练的机会，以及“影子 AI”和“学徒断层”等现实隐忧；
+- 站在 2026 年底回头看，这本书里哪些观点依然不过时，哪些例子已经显老，以及它到底适合谁读。
+
+如果你有想看我一起聊的 AI 书籍或研究论文，欢迎在评论区留言！
+
+### 章节目录（Chapters）
+00:00 欢迎来到读书会
+01:38 “异类心智”与锯齿状边界
+04:29 共同智能的四条原则
+06:48 AI 在生活中扮演的角色
+09:48 哪些不过时，哪些已过时
+12:18 这本书适合谁读？
+
+### 参考资料与来源（Sources）
+- Ethan Mollick, *Co-Intelligence: Living and Working with AI*, Portfolio (Penguin Random House), April 2, 2024.
+- Fabrizio Dell'Acqua, Edward McFowland III, Ethan Mollick, Hila Lifshitz-Assaf, Katherine C. Kellogg, Saran Rajendran, Lisa Krayer, François Candelon, Karim R. Lakhani, *"Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality"*, Harvard Business School Working Paper 24-013, September 22, 2023 (BCG study, n = 758 consultants).
+
+### 素材授权与致谢（Video Credits）
+- Mixkit: https://mixkit.co/license/#videoFree
+- Coverr: https://coverr.co/license
+
+
+## 标签（Tags）
+AIfrontline, AI读书会, Co-Intelligence, 伊桑莫利克, Ethan Mollick, 人工智能入门, 锯齿状边界, 共同智能, 人机协作, 半人马模式, 赛博格模式, AI工具, 职场AI, AI教育, 沃顿商学院, 普通人学AI, 科技读书, Paula
+
+==================== Book-Club-Turing-English ====================
+
+## Title
+Book Club: Can Machines Think? Alan Turing's 1950 Paper, Explained
+
+## Description
+Can machines think? In 1950, Alan Turing opened his paper "Computing Machinery and Intelligence" with that question, then replaced it with a game.
+
+In this Book Club episode, I walk through the paper in plain language: the imitation game, the nine objections Turing answered, the prediction he made for fifty years ahead, his idea of a "child machine" that learns, and how it all holds up now that we chat with AI every day, including the 2025 three-party Turing test by Cameron Jones and Benjamin Bergen.
+
+I'm Paula, and I've been working in computer technology for over forty years.
+
+Chapters
+00:00 Can machines think?
+01:08 The imitation game
+03:25 The prediction
+04:39 The objections
+08:26 Learning machines
+09:19 How it holds up today
+11:35 What I'd take from it
+
+Sources
+- A. M. Turing, "Computing Machinery and Intelligence," Mind, Vol. LIX, No. 236, October 1950, pp. 433–460. Text consulted: https://redirect.cs.umbc.edu/courses/471/papers/turing.pdf
+- Cameron R. Jones and Benjamin K. Bergen, "Large Language Models Pass the Turing Test," 2025. https://arxiv.org/abs/2503.23674
+
+How I checked this: quotations are taken from the text of Turing's paper. The 2025 results are taken from the abstract of the Jones and Bergen paper.
+
+Footage credits
+Stock video from Mixkit, used under the Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree). Clip list: clips/credits.csv.
+The people in the stock footage are illustrative and are not the people discussed.
+
+Narration is synthesized.
+
+## Tags
+Alan Turing, Turing test, imitation game, Computing Machinery and Intelligence, AI history, Book Club, chatbots, GPT-4.5, philosophy of AI, can machines think
+
+## Playlist
+Book Club
+
+==================== Book-Club-Turing-Chinese ====================
+
+## 标题
+读书会：机器能思考吗？一起读图灵1950年的《计算机器与智能》
+
+备选标题：
+- 图灵测试从哪来？读书会：《计算机器与智能》（中文版）
+- 读书会｜艾伦·图灵《计算机器与智能》：模仿游戏、九种反对意见与今天的AI
+
+## 简介
+有一个问题，听起来很简单，其实一点也不简单：机器能思考吗？
+
+一九五零年，英国数学家艾伦·图灵在《心灵》期刊上发表了《计算机器与智能》。在这期读书会里，我用平实的话带你读一遍这篇论文：他设计的“模仿游戏”，他的预测，他认真列出并回答的九种反对意见，以及他提出的“会学习的机器”。最后，我们再看看，到了今天人人都能在手机上和AI聊天的时候，这些想法还站不站得住。
+
+我是Paula。我在计算机技术领域工作了四十多年。我觉得每个人都应该至少认识一下这篇论文。
+
+本视频是英文版读书会的中文版，内容相同。
+
+## 章节
+0:00 机器能思考吗？
+1:18 模仿游戏
+3:52 图灵的预测
+5:11 反对意见
+9:33 会学习的机器
+10:31 今天再看这篇论文
+13:12 我想从中带走的
+
+## 来源
+- A. M. Turing, "Computing Machinery and Intelligence", Mind, Vol. LIX, No. 236 (1950), pp. 433–460. https://academic.oup.com/mind/article/LIX/236/433/986238
+- 论文介绍：https://en.wikipedia.org/wiki/Computing_machinery_and_intelligence
+- Cameron R. Jones & Benjamin K. Bergen, "Large Language Models Pass the Turing Test," 2025. https://arxiv.org/abs/2503.23674
+
+## 画面与素材鸣谢
+- 艾伦·图灵肖像：Alan Turing (1951), Elliott & Fry, Wikimedia Commons, 公有领域。https://commons.wikimedia.org/wiki/File:Alan_Turing_(1951).jpg
+- 资料影片：Using the Bank (1947)；American Look (Part I) (1958)。Internet Archive, Prelinger Archives, 公有领域。https://archive.org/details/Usingthe1947 · https://archive.org/details/American1958
+- 其余画面：Mixkit 免费素材视频，Mixkit Stock Video Free License。https://mixkit.co/license/#videoFree （Mixkit 不要求署名，此处列出以备查考；完整清单见 credits.csv）
+- 画面中的人物均为素材演员，不代表任何真实的历史人物；图灵本人只以肖像照片出现。
+
+## 标签
+读书会, 图灵, 艾伦图灵, 图灵测试, 模仿游戏, 计算机器与智能, 人工智能, AI历史, AI, 论文解读, Book Club, Alan Turing, Turing test, AIfrontline
+
+==================== How-To-GitHub-English ====================
+
+## Title Options
+1. How to Set Up GitHub for Your AI Notes (Switch AI Assistants Anytime — Beginner Step-by-Step) *(recommended)*
+2. Keep Your AI Notes Private on GitHub — No Coding Required (Beginner Guide)
+3. Stop Repeating Yourself to AI: Store Your Notes in a Free Private GitHub Folder
+
+## Playlist
+How-Tos
+
+## Description
+Tired of teaching a new AI assistant your writing style and projects from scratch every time you switch tools? In this beginner-friendly, no-coding-required walkthrough, I'll show you step by step how to set up a free, private GitHub repository to hold your plain-text Markdown notes—so your knowledge stays yours and moves easily between AI assistants.
+
+All on-screen examples use fictional demo data (`alex-rivera-notes` / `my-ai-notes`).
+
+### Chapters
+00:00 Why Keep Your Notes in GitHub
+01:08 Step 1: Create Your GitHub Account
+02:15 Step 2: Create a Private Repository
+03:32 Step 3: Organize and Upload Your Notes
+05:30 Step 4: Connect an AI Assistant
+07:00 Step 5: Switch Assistants Anytime
+08:04 Step 6: Keep Your Private Data Safe
+09:34 Recap and Next Steps
+
+### Official Documentation Cited
+- Creating an account on GitHub (GitHub Docs): https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github
+- Creating a new repository (GitHub Docs): https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository
+- Adding a file to a repository (GitHub Docs): https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
+- Setting repository visibility (GitHub Docs): https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility
+- Configuring two-factor authentication (GitHub Docs): https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication
+- Use the GitHub integration (Claude Help Center): https://support.claude.com/en/articles/10167454-use-the-github-integration
+
+### Stock Footage Credits
+Free-licensed real-people video clips from Coverr (https://coverr.co/license).
+
+On-screen mock screens and local Git demo graphics are original illustrative visuals using fictional data.
+
+## Tags
+github for beginners, ai notes, switch ai assistants, github private repository, markdown notes for ai, claude github integration, how to use github without coding, personal knowledge base ai, aifrontline, ai how to, ai productivity, two factor authentication github
+
+==================== How-To-GitHub-Chinese ====================
+
+## 标题
+1. GitHub 笔记教程：把笔记放在自己手里，随时换 AI 助手（新手一步一步跟着做）（推荐）
+2. 不用写代码：在 GitHub 建一个私人文件夹，存放你的 AI 笔记
+3. 换 AI 助手不用从头教：用 GitHub 保存你的 Markdown 笔记
+
+## 播放列表
+How-Tos（实用教程）
+
+## 简介
+你有没有花很多时间教一个 AI 助手你的写作风格和项目，结果一换新工具，就得从头再来？这期节目里，我会一步一步带你，不用写代码，在 GitHub 上建一个免费的私人仓库，用来存放纯文本的 Markdown 笔记。这样，你的笔记一直属于你，也能轻松地在不同的 AI 助手之间搬来搬去。
+
+视频里的示例人物 Alex Rivera、用户名 alex-rivera-notes 和仓库 my-ai-notes 都是虚构的。
+
+提醒：就算是私人仓库，也千万不要上传密码、API 密钥或其他敏感资料。
+
+### 章节
+00:00 为什么把笔记放在GitHub
+01:26 第一步：注册GitHub账号
+02:42 第二步：建一个私人仓库
+04:19 第三步：整理并上传笔记
+06:35 第四步：连接AI助手
+08:24 第五步：随时更换助手
+09:41 第六步：保护私人资料
+11:28 回顾与下一步
+
+### 官方说明来源
+- 注册 GitHub 账号（GitHub Docs）：https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github
+- 创建新仓库（GitHub Docs）：https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository
+- 向仓库添加文件（GitHub Docs）：https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
+- 设置仓库可见性（GitHub Docs）：https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility
+- 设置双重验证（GitHub Docs）：https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication
+- 使用 GitHub 集成（Claude 帮助中心）：https://support.anthropic.com/en/articles/10167454-using-the-github-integration
+
+### 素材致谢
+画面使用免费授权的真人实拍素材，来自 Mixkit（https://mixkit.co/license/）和 Coverr（https://coverr.co/license）。画面中的人物是素材演员，不代表任何真实的特定人物。
+
+## 标签
+GitHub 教程, GitHub 新手, AI 笔记, 更换 AI 助手, GitHub 私人仓库, Markdown 笔记, Claude GitHub 集成, 不用写代码学 GitHub, 个人知识库, AIfrontline, AI 实用教程, 双重验证
+
+==================== Shorts ====================
+
+## 1. gemini-en.mp4
+
+Title: Google Says Gemini 4 Code Was Stolen Over Christmas. Are You Affected? #Shorts
+
+Description:
+Over Christmas, an attacker copied code from Google's Gemini 4. Are users affected?
+
+Google says that on December 24 and 25, 2026, an attacker got into a standalone cloud testing environment, exploited a vulnerability involving an employee credential, and copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google says both are widely available models, and that it saw no indication the attacker accessed its other models, including unreleased ones. It also says there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.
+
+Still not disclosed: whether model weights were taken, how much code was copied, or who did it. Google says it is working with law enforcement.
+
+My takeaway: by Google's account, this was about stolen code, not user data. Still, check important AI answers yourself.
+
+Full video: Google's Gemini 4 Code Theft — What It Means When an AI Lab Gets Hacked
+
+Stock footage from Coverr, used as illustration.
+
+#AI #Gemini #Google #AINews #Shorts #AIfrontline
+
+Sources:
+- Google, "Unauthorized exfiltration from a testing environment" (Dec 29, 2026): https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+- Alphabet Inc. Form 8-K (Dec 29, 2026): https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm
+
+Credits: Coverr stock clips, Coverr License (see credits.csv). Voice: Microsoft edge-tts en-US-AvaMultilingualNeural.
+
+Tags: Gemini 4, Google Gemini, Gemini code stolen, AI security, AI news, Google, AI safety, AIfrontline, Shorts
+
+---
+
+## 2. gemini-zh.mp4
+
+Title: 谷歌称 Gemini 4 代码在圣诞节期间被盗，用户会受影响吗？ #Shorts
+
+Description:
+圣诞节期间，有人复制了谷歌 Gemini 4 的代码。用户会受影响吗？
+
+谷歌表示，2026 年 12 月 24 日和 25 日，攻击者进入一个独立的云端测试环境，利用一个涉及员工凭证的漏洞，复制了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码。谷歌说，这两个模型都已广泛开放使用，也没有迹象显示攻击者接触到它的其他模型，包括尚未发布的模型。谷歌还表示，没有迹象显示模型被篡改、有内部人员参与，或客户数据、用户数据和训练数据遭到未经授权的访问。
+
+目前仍未说明的是：模型权重有没有被拿走，复制了多少代码，以及是谁干的。谷歌说正在与执法部门合作调查。
+
+我的看法：按照谷歌的说法，这次事件涉及的是被盗的代码，而不是用户数据。不过，AI 给出的重要答案，还是值得自己核实一下。
+
+完整视频：谷歌 Gemini 4 代码被盗，AI 实验室被入侵对普通人意味着什么
+
+素材画面来自 Coverr，仅为示意。
+
+#AI #Gemini #谷歌 #人工智能 #Shorts #AIfrontline
+
+Sources:
+- 谷歌官方博客（2026年12月29日）：https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+- Alphabet 8-K 文件（2026年12月29日）：https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm
+
+Credits: Coverr 素材，Coverr License（见 credits.csv）。配音：Microsoft edge-tts zh-CN-XiaoxiaoNeural（语速 +8%）。
+
+Tags: Gemini 4, 谷歌, Gemini 代码被盗, AI 安全, AI 新闻, 人工智能, AIfrontline, Shorts
+
+---
+
+## 3. cointelligence-en.mp4
+
+Title: Be the Human in the Loop — One Idea from Ethan Mollick's Co-Intelligence #Shorts
+
+Description:
+One simple idea from Ethan Mollick's book "Co-Intelligence: Living and Working with AI" (2024): be the human in the loop.
+
+AI can sound completely confident and still be wrong. Mollick's point is that a person has to stay responsible for the result: you check it, you judge it, and you decide what to keep. That doesn't mean avoiding AI. It means not handing over your judgment. Read the email AI drafts before it goes out, check the facts it gives you, and look back at the original when it summarizes something.
+
+Next time AI gives you something that looks finished, pause, check one thing, and make the call yourself.
+
+Full video: Co-Intelligence by Ethan Mollick: Still Worth Reading in 2026? | AIfrontline Book Club
+
+Stock footage from Coverr, used as illustration.
+
+#AI #CoIntelligence #EthanMollick #BookClub #Shorts #AIfrontline
+
+Sources:
+- Ethan Mollick, Co-Intelligence: Living and Working with AI, Portfolio, 2024.
+- Forbes, "Ethan Mollick On The Four Rules Of Co-Intelligence With AI" (May 7, 2024): https://www.forbes.com/sites/peterhigh/2024/05/07/ethan-mollick-on-the-four-rules-of-co-intelligence-with-ai/
+
+Credits: Coverr stock clips, Coverr License (see credits.csv). Voice: Microsoft edge-tts en-US-AvaMultilingualNeural.
+
+Tags: Co-Intelligence, Ethan Mollick, human in the loop, AI book, how to use AI, AI tips, AIfrontline, Shorts
+
+---
+
+## 4. cointelligence-zh.mp4
+
+Title: 做人在回路中的那个人——伊森·莫里克《共同智能》的一个实用想法 #Shorts
+
+Description:
+伊森·莫里克（Ethan Mollick）的《共同智能：与 AI 一起生活和工作》（Co-Intelligence, 2024）里有一个简单的想法：做人在回路中的那个人。
+
+AI 可能说得非常自信，却依然是错的。莫里克的意思是，必须有人继续对结果负责：你来检查，你来判断，你来决定保留什么。这不是说要避开 AI，而是不要把你的判断交出去。AI 起草的邮件，发出前你读一遍；它给你的事实，你去核实；它做的总结，你回头看看原文。
+
+下次 AI 给你一个看起来已经完成的东西时，先停一下，核实一件事，然后自己做决定。
+
+完整视频：《Co-Intelligence》（与AI共同生活与工作）精讲：普通人必看的4条AI原则与“锯齿状边界”｜AIfrontline 读书会 第1期
+
+素材画面来自 Coverr，仅为示意。
+
+#AI #共同智能 #人工智能 #读书 #Shorts #AIfrontline
+
+Sources:
+- Ethan Mollick, Co-Intelligence: Living and Working with AI, Portfolio, 2024.
+- Forbes 访谈（2024年5月7日）：https://www.forbes.com/sites/peterhigh/2024/05/07/ethan-mollick-on-the-four-rules-of-co-intelligence-with-ai/
+
+Credits: Coverr 素材，Coverr License（见 credits.csv）。配音：Microsoft edge-tts zh-CN-XiaoxiaoNeural。
+
+Tags: 共同智能, Co-Intelligence, Ethan Mollick, 人在回路, AI 书籍, 如何使用 AI, AIfrontline, Shorts
