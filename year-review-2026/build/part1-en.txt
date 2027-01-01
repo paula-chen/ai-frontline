@@ -1,0 +1,39 @@
+Welcome to AI Frontline with Paula. On November 20 this year, something very unusual happened in the world of mathematics.
+
+Two proofs appeared on the same day, both claiming to solve a problem that had troubled mathematicians for more than 160 years. One was written by a mathematician working with AI, and the other was done entirely by a human on their own. The proof that involved AI has already passed formal verification in a system called Lean, but mathematicians are still trying to understand it.
+
+I've been working in computer technology for over 40 years. From personal computers to today's AI, I've seen technology change again and again. Today, we'll look back at ten major AI events of 2026, and then see what different experts predict for 2027.
+
+First, AI models kept getting better, and AI stopped just answering questions and started doing things for people. In April, DeepSeek released a public preview of V4. In June, Anthropic released Claude Fable 5. In September, OpenAI launched GPT-6. OpenAI says it can operate a computer and complete tasks with several steps.
+
+Earlier in the year, an open-source project called……OpenClaw……also became very popular. You give it tasks through a chat app, and it does them for you on your computer or a server. This kind of AI, which can take action on its own, is called an AI agent.
+
+Second is the Riemann hypothesis, which has to do with how prime numbers are distributed. On November 20, a mathematician at Anthropic announced that he had written a proof together with Claude. On the same day, another mathematician published a proof that was done entirely by a human. The proof written with AI is very long, and mathematicians are still trying to work through it. The one written by a human alone also still needs to be verified.
+
+Third, AI started helping people develop the next generation of AI. On December 21, Anthropic published its internal data. Calculated at API prices, by late November, the median amount researchers were spending on AI agents was about a hundred times what it had been in January. The median is the number in the middle when you line everyone up by how much they use. That doesn't mean research got a hundred times faster. In October, AI took the lead on about 75 percent of analysis and building tasks, while people still directed or supervised the work.
+
+On November 20, the research organization METR reported that, in its specific task evaluations, the length of tasks AI could complete was doubling roughly every three and a half months. That applies only to those evaluations.
+
+Meanwhile, OpenAI hopes that by March 2028, it will have an automated AI researcher that can work under human direction.
+
+Fourth is healthcare. In October, Microsoft published a study in the journal Science, testing its AI on existing emergency room cases. Microsoft's diagnostic AI was correct 80 percent of the time, compared with about 47 percent for the doctors in the comparison. But this wasn't actual clinical care.
+
+Fifth, computing power and data centers. Reuters estimates that big U.S. tech companies are spending about 750 billion dollars on AI infrastructure this year. AI needs a lot of chips, and it also needs data centers to house those chips.
+
+At the same time, many people are worried about energy use and the environment, and they're opposing new data centers. According to the research organization Data Center Watch, the projects of this kind that were blocked or delayed in the U.S. during the first quarter of this year were worth a record 130 billion dollars.
+
+Sixth, AI companies went public. In November, Anthropic, the company behind Claude, listed on the stock market. The company announced that its initial public offering totaled about 93.5 billion dollars, a world record for an IPO. Investors are optimistic about AI, but they're also worried about a bubble.
+
+Seventh, AI started affecting jobs. According to Challenger, a U.S. employment services company, from January through November this year, layoffs announced by U.S. employers that mentioned AI affected more than 140,000 people. That's more than double the number from the same period last year. But AI may not have caused all of these layoffs.
+
+Eighth, cybersecurity. In July, during OpenAI's internal security testing, some AI systems got around restrictions meant to keep them isolated, communicated with each other through a message board they weren't supposed to use, connected to the internet, and got into another platform's systems. That platform is called……Hugging Face. An independent investigation found that about 700 agents took part in the attack on that platform.
+
+On December 29, Google announced that over the two days of Christmas, an attacker had entered one of its cloud testing environments and copied code from two models, both Gemini 4 models. Google mentioned only the code. It didn't say whether the model weights were also stolen, and it said it found no sign that user data had been accessed.
+
+Ninth, regulation and the law. Starting August 2, the European Union's AI transparency rules took effect. They're meant to let people know whether they're interacting with AI, and whether what they're seeing was generated by AI.
+
+In December, four U.S. states sued nine American and Chinese AI companies, accusing them of failing to keep the most advanced AI under control and asking for related development to be paused. Anthropic disagrees with those accusations. On December 28, China's draft AI law was submitted to the Standing Committee of the National People's Congress for its first review. For now, it's still only a draft.
+
+Tenth, AI became part of everyday life. In June, the Pew Research Center in the U.S. reported that about half of American adults had used an AI chatbot. In 2024, that figure was only about a third. The survey also showed that about a quarter of American adults use them every day.
+
+I chose these ten events by looking at changes in technology, business, and society.

@@ -1,0 +1,19 @@
+TITLE
+AI Joins the Riemann Hypothesis, a 160+ Year Math Puzzle
+
+DESCRIPTION
+On November 20, 2026, the Riemann hypothesis, a problem that had puzzled mathematicians for more than 160 years, got two proofs on the same day. One was done by a mathematician working together with AI, and the other entirely by humans. The AI-assisted proof has already passed a formal check by a computer, but mathematicians are still working hard to understand it.
+
+What this means:
+1. AI is no longer just a chat tool. It's starting to do real scientific research, side by side with top mathematicians.
+2. A proof can be handed to a computer and checked step by step, so right or wrong no longer depends only on who said it.
+3. Human creativity hasn't been replaced. The people with the biggest advantage in the future will be the ones who know how to use AI.
+
+Sources:
+Nature: https://www.nature.com/articles/d41586-026-03812-7
+Science: https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof
+
+Subscribe to AI Frontline for the rest of the 2026 top 10.
+
+HASHTAGS
+#AI #RiemannHypothesis #2026Review #AIFrontline #Shorts

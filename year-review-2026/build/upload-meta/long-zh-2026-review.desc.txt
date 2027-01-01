@@ -1,0 +1,38 @@
+这一期把 2026 年 AI 十大最重要事件连起来看，再看看 2027 年会怎样。从 AI 参与困扰数学家一百六十多年的黎曼猜想，到 AI 自己造下一代 AI、AI 对决急诊医生、数据中心、史上最大的股票上市、工作、声音诈骗、AI 新规、聊天机器人，以及开始替人干活的 AI。最后是 2027 年的四个预测，以及它们对你意味着什么。
+
+章节：
+00:00 第一件 AI 参与黎曼猜想
+00:52 第二件 AI 开始自己造下一代 AI
+02:04 第三件 AI 对决急诊医生
+03:30 第四件 AI 数据中心与小镇的反对
+04:53 第五件 史上最大的一次股票上市
+06:25 第六件 AI 与你的工作
+07:44 第七件 AI 网络攻击和声音诈骗
+09:13 第八件 AI 该不该告诉你它是 AI
+10:49 第九件 AI 聊天机器人走进日常生活
+12:06 第十件 AI 开始替你干活
+13:31 2027 年会怎样：四个预测
+
+这说明了什么？
+1. AI 正在从回答问题，走向真正动手做事，走进科研、医疗、办公室和日常生活。
+2. 它关系到你的钱、你的工作和你的安全，值得弄明白。
+3. 从小事开始用 AI，检查它的答案，付款和重要决定留在自己手里。
+
+资料来源：
+Nature：https://www.nature.com/articles/d41586-026-03812-7
+Science：https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof
+Anthropic 数据（2026 年 12 月 21 日，MLQ.ai 转述）：https://mlq.ai/news/anthropic-says-ai-agent-spend-per-researcher-grew-100x-in-2026-as-code-output-hit-150x/
+METR（2026 年 11 月 20 日）：https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+微软 AI（2026 年 10 月 22 日）：https://microsoft.ai/news/building-medical-superintelligence/
+路透社，经 Khaleej Times 转载（2026 年 12 月 29 日）：https://www.khaleejtimes.com/world/ai-2026-major-breakthroughs-risks-rising-public-concerns
+Anthropic 上市（2026 年 11 月 20 日）：https://www.anthropic.com/news/ipo-close
+CFO Dive 报道 Challenger 数据（2026 年 12 月 3 日）：https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/
+METR 调查（2026 年 8 月 26 日）：https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+欧盟委员会（2026 年 8 月 2 日）：https://digital-strategy.ec.europa.eu/en/factpages/quick-facts-transparency-rules-ai-systems
+皮尤研究中心（2026 年 6 月 17 日）：https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/
+Decrypt（2026 年 12 月 22 日）：https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai
+路透社，经 Biloxi Sun Herald 转载（2026 年 12 月 30 日）：http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KBN3XZ1VV?channel=frL012
+
+想看更多 AI 新闻和它对我们的意义，欢迎订阅 AI Frontline。
+
+#AI #人工智能 #2026回顾 #2027预测 #AIFrontline

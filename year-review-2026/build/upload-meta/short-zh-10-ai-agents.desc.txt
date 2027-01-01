@@ -1,0 +1,16 @@
+2026 年，AI 从回答问题，走向替人办事。DeepSeek 4 月公开 V4 预览版，Anthropic 6 月发布 Claude Fable 5，OpenAI 9 月推出 GPT-6，并表示它能操作电脑、完成多步骤工作。开源项目 OpenClaw 可以在聊天软件里接任务，替你去完成。
+
+这说明了什么？
+1. 2026 年最大的变化，不只是 AI 更会聊天，而是 AI 开始动手了。
+2. 想想你每天的事，哪些可以交给 AI，哪些要自己留着。
+3. 小事可以让它做，但付款、发重要邮件，一定要自己确认。
+
+资料来源：
+DeepSeek（2026 年 4 月 24 日）：https://api-docs.deepseek.com/news/news260424/
+The Verge（2026 年 6 月 9 日）：https://www.theverge.com/news/946725/anthropic-releases-claude-fable-5-mythos
+9to5Mac（2026 年 9 月 4 日）：https://9to5mac.com/2026/09/04/openai-releasing-major-upgrade-to-chatgpt-and-codex-with-gpt-6-astra-details-here/
+Decrypt（2026 年 12 月 22 日）：https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai
+
+想看完整的 2026 年 AI 十大最重要事件，欢迎订阅 AI Frontline。
+
+#AI #人工智能 #智能体 #AIFrontline #Shorts

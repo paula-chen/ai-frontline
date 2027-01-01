@@ -1,0 +1,20 @@
+TITLE
+AI Is Starting to Build the Next AI!
+
+DESCRIPTION
+AI is starting to build the next AI. At Anthropic, the company behind Claude, most of the research work is already led by AI, while people still direct it and check its work. The amount of time AI can work on its own roughly doubles every three and a half months: today an hour, and at this pace, a year from now, that could be ten hours. OpenAI wants to build its own "AI researcher" before March 2028.
+
+What this means:
+1. AI isn't just helping people write. It's already helping people build AI.
+2. The next AI will arrive faster than you think.
+3. The real question isn't whether AI will replace people. It's who's still in charge of it.
+
+Sources:
+Anthropic data (Dec 21, 2026), via MLQ.ai: https://mlq.ai/news/anthropic-says-ai-agent-spend-per-researcher-grew-100x-in-2026-as-code-output-hit-150x/
+METR (Nov 20, 2026): https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+OpenAI (Sept 6, 2026): https://openai.com/index/research-acceleration-view-inside-openai/
+
+Subscribe to AI Frontline for the rest of the 2026 top 10.
+
+HASHTAGS
+#AI #AIAgents #2026Review #AIFrontline #Shorts

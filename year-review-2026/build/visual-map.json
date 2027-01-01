@@ -1,0 +1,232 @@
+{
+  "1": {
+    "1": [
+      {
+        "card": "opening",
+        "index": 0
+      }
+    ],
+    "3": [
+      {
+        "card": "event01",
+        "index": 0
+      },
+      {
+        "card": "timeline_models",
+        "index": 37
+      }
+    ],
+    "4": [
+      {
+        "card": "openclaw",
+        "index": 0
+      }
+    ],
+    "5": [
+      {
+        "card": "event02",
+        "index": 0
+      },
+      {
+        "card": "math",
+        "index": 19
+      }
+    ],
+    "6": [
+      {
+        "card": "event03",
+        "index": 0
+      },
+      {
+        "card": "spend100",
+        "index": 22
+      },
+      {
+        "card": "al4",
+        "index": 139
+      }
+    ],
+    "7": [
+      {
+        "card": "metr",
+        "index": 0
+      }
+    ],
+    "8": [
+      {
+        "card": "openai2028",
+        "index": 0
+      }
+    ],
+    "9": [
+      {
+        "card": "event04",
+        "index": 0
+      },
+      {
+        "card": "medical",
+        "index": 7
+      }
+    ],
+    "10": [
+      {
+        "card": "event05",
+        "index": 0
+      },
+      {
+        "card": "infra",
+        "index": 12
+      }
+    ],
+    "11": [
+      {
+        "card": "datacenter",
+        "index": 0
+      }
+    ],
+    "12": [
+      {
+        "card": "event06",
+        "index": 0
+      },
+      {
+        "card": "ipo",
+        "index": 15
+      }
+    ],
+    "13": [
+      {
+        "card": "event07",
+        "index": 0
+      },
+      {
+        "card": "layoffs",
+        "index": 14
+      }
+    ],
+    "14": [
+      {
+        "card": "event08",
+        "index": 0
+      },
+      {
+        "card": "hf_intro",
+        "index": 9
+      },
+      {
+        "card": "hf700",
+        "index": 96
+      }
+    ],
+    "15": [
+      {
+        "card": "gemini",
+        "index": 0
+      }
+    ],
+    "16": [
+      {
+        "card": "event09",
+        "index": 0
+      },
+      {
+        "card": "regulation_eu",
+        "index": 10
+      }
+    ],
+    "17": [
+      {
+        "card": "regulation",
+        "index": 0
+      }
+    ],
+    "18": [
+      {
+        "card": "event10",
+        "index": 0
+      },
+      {
+        "card": "pew",
+        "index": 15
+      }
+    ]
+  },
+  "2": {
+    "3": [
+      {
+        "card": "pred_super1",
+        "index": 0
+      }
+    ],
+    "4": [
+      {
+        "card": "pred_super",
+        "index": 0
+      }
+    ],
+    "5": [
+      {
+        "card": "pred_robots",
+        "index": 0
+      }
+    ],
+    "6": [
+      {
+        "card": "pred_jobs",
+        "index": 0
+      }
+    ],
+    "7": [
+      {
+        "card": "pred_invest",
+        "index": 0
+      }
+    ],
+    "8": [
+      {
+        "card": "pred_risk",
+        "index": 0
+      }
+    ],
+    "9": [
+      {
+        "card": "pred_cyber",
+        "index": 0
+      }
+    ],
+    "10": [
+      {
+        "card": "pred_summary",
+        "index": 0
+      }
+    ],
+    "14": [
+      {
+        "card": "tip1",
+        "index": 0
+      }
+    ],
+    "15": [
+      {
+        "card": "tip2",
+        "index": 0
+      }
+    ],
+    "16": [
+      {
+        "card": "tip3",
+        "index": 0
+      },
+      {
+        "card": "tip_scam",
+        "index": 35
+      }
+    ],
+    "18": [
+      {
+        "card": "end",
+        "index": 43
+      }
+    ]
+  }
+}

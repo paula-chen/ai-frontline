@@ -1,0 +1,59 @@
+[
+  {
+    "id": "01-riemann",
+    "part": "1",
+    "title_zh": "同一天出现\\N两份黎曼猜想证明",
+    "title_en": "TWO PROOFS. ONE DAY.",
+    "choices": [
+      [
+        0,
+        1
+      ]
+    ],
+    "script_zh": "0:00–约 0:27",
+    "script_en": "about 0:00–0:36",
+    "description": "Opening hook: two claimed proofs of the Riemann hypothesis appeared on the same day; the AI-assisted proof passed Lean verification."
+  },
+  {
+    "id": "02-ai-research",
+    "part": "1",
+    "title_zh": "AI 开始研发\\N下一代 AI",
+    "title_en": "AI IS BUILDING\\NTHE NEXT AI",
+    "choices": [
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        6
+      ]
+    ],
+    "script_zh": "1:36–约 2:17 (or to 2:27)",
+    "script_en": "extended preferred range ends before the healthcare section",
+    "description": "AI accelerating AI research: Anthropic's median agent spending, with the caveat that this does not mean research is 100 times faster, plus METR and OpenAI when they fit."
+  },
+  {
+    "id": "03-2027-predictions",
+    "part": "2",
+    "title_zh": "2027 年，\\NAI 会超过人类吗？",
+    "title_en": "WILL AI SURPASS\\NUS IN 2027?",
+    "choices": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "script_zh": "5:55–6:32",
+    "script_en": "start of the 2027 predictions",
+    "description": "2027 predictions: Suleyman and Marcus disagree about whether AI will surpass humans."
+  }
+]

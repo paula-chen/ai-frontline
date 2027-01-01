@@ -1,0 +1,26 @@
+TITLE
+AI 开始自己造下一代 AI 了！
+
+DESCRIPTION
+AI 开始自己造下一代 AI 了！这是 2026 年 AI 十大最重要事件的第二件。
+
+Anthropic 在 2026 年 12 月 21 日公布的数据显示，十月约 75% 的分析和构建任务由 AI 主导完成，但仍由人指导或监督。METR 的特定任务评测显示，AI 能完成的任务长度大约每 3.6 个月翻一倍。照这个速度，今天一小时的任务，一年后可能变成十个小时。OpenAI 也希望在 2028 年 3 月前，做出能在人类指导下工作的自动化 AI 研究员。
+
+那么，会不会有一天，有些项目根本不需要人来指挥？现在还不是。人仍然在指挥、在把关，但需要人插手的地方，正在一点点变少。
+
+这说明了什么？
+第一，AI 不只是帮人写东西，它已经在帮人造 AI。
+第二，下一代 AI，会来得比你想的快。
+第三，真正要问的不是 AI 会不会取代人，而是，谁还在指挥它。
+
+下一件：AI 看急诊病例，准确率是医生的将近两倍。它真的比医生强吗？
+
+想了解完整的 2026 年 AI 十大最重要事件，欢迎订阅 AI Frontline。
+
+资料来源：
+Anthropic 数据（2026 年 12 月 21 日，MLQ.ai 转述）：https://mlq.ai/news/anthropic-says-ai-agent-spend-per-researcher-grew-100x-in-2026-as-code-output-hit-150x/
+METR（2026 年 11 月 20 日）：https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+OpenAI 自动化 AI 研究员目标（2026 年 9 月 6 日）：https://openai.com/index/research-acceleration-view-inside-openai/
+
+HASHTAGS
+#AI #人工智能 #2026回顾 #AIFrontline #Shorts

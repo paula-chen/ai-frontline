@@ -1,0 +1,24 @@
+TITLE
+AI 新规来了：AI 该不该告诉你它是 AI？
+
+DESCRIPTION
+2026 年 8 月 2 日起，欧盟 AI 透明规定开始实施，让人们知道自己是否在和 AI 交流、看到的是否是 AI 生成的内容。12 月，美国四个州起诉九家美国和中国的 AI 公司，这些是指控，Anthropic 不认同。12 月 28 日，中国人工智能法草案提交初次审议，目前还只是草案。
+
+这说明了什么？
+1. 以后你可能更容易发现，来电、视频或消息是不是 AI，免得被骗、被骗钱。
+2. 政府也在担心大家的安全，但规则跟上之前，最靠得住的还是你自己。
+3. 声音、视频、消息，先自己确认是不是真的，再相信，再付钱。
+4. AI 助手处理日常小事很方便。但要不要把银行账户、信用卡或付款，完全交给 AI，一定要三思。还要注意，你用的 AI 怎么处理你的个人信息。
+
+资料来源：
+欧盟委员会（2026 年 8 月 2 日）：https://digital-strategy.ec.europa.eu/en/factpages/quick-facts-transparency-rules-ai-systems
+BBC News（2026 年 12 月 16 日）：https://www.bbc.co.uk/news/articles/c3pw4glkp202o
+新华社，经澎湃新闻转载（2026 年 12 月 28 日）：https://www.thepaper.cn/newsDetail_forward_34800632
+
+想看完整的 2026 年 AI 十大最重要事件，欢迎订阅 AI Frontline。
+
+HASHTAGS
+#AI #人工智能 #AI监管 #AIFrontline #Shorts
+
+HASHTAGS
+#AI #人工智能 #AI监管 #AIFrontline #Shorts

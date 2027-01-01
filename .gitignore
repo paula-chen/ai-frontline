@@ -13,7 +13,7 @@ secrets/
 *.pem
 *.key
 
-# media stays off GitHub
+# media stays off GitHub, except small final thumbnails
 *.mp4
 *.mov
 *.mp3
@@ -22,7 +22,12 @@ secrets/
 *.jpg
 *.jpeg
 *.png
+!/year-review-2026/thumbnails/*.jpg
 *.srt
 *.vtt
 *.ass
 *.zip
+
+# Python caches
+__pycache__/
+*.pyc

@@ -1,0 +1,38 @@
+The 10 biggest AI stories of 2026, one after another, and then a look ahead at 2027. From AI helping with a math problem that puzzled mathematicians for 160+ years, to AI building the next AI, AI vs. ER doctors, data centers, the biggest stock debut ever, jobs, voice scams, AI rules, chatbots, and AI that does the work for you. At the end, four predictions for 2027, and what they mean for you.
+
+Chapters:
+00:00 #1 AI and the Riemann Hypothesis
+01:06 #2 AI Is Starting to Build the Next AI
+02:29 #3 AI vs. ER Doctors
+03:55 #4 AI Data Centers and the Towns Fighting Back
+05:22 #5 The Biggest Stock Debut Ever
+06:57 #6 AI and Your Job
+08:21 #7 AI Hackers and Voice Scams
+09:45 #8 Should AI Have to Tell You It's AI?
+11:23 #9 AI Chatbots in Everyday Life
+12:40 #10 AI That Does the Work for You
+14:07 What 2027 Brings: 4 Predictions
+
+What this means:
+1. AI is moving from answering questions to doing real work, in science, medicine, offices, and everyday life.
+2. It touches your money, your job, and your safety, so it pays to understand it.
+3. Start with small tasks, check the answers, and keep payments and important decisions in your own hands.
+
+Sources:
+Nature: https://www.nature.com/articles/d41586-026-03812-7
+Science: https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof
+Anthropic data (Dec 21, 2026), via MLQ.ai: https://mlq.ai/news/anthropic-says-ai-agent-spend-per-researcher-grew-100x-in-2026-as-code-output-hit-150x/
+METR (Nov 20, 2026): https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+Microsoft AI (Oct 22, 2026): https://microsoft.ai/news/building-medical-superintelligence/
+Reuters, via Khaleej Times (Dec 29, 2026): https://www.khaleejtimes.com/world/ai-2026-major-breakthroughs-risks-rising-public-concerns
+Anthropic IPO (Nov 20, 2026): https://www.anthropic.com/news/ipo-close
+CFO Dive on Challenger data (Dec 3, 2026): https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/
+METR investigation (Aug 26, 2026): https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+European Commission (Aug 2, 2026): https://digital-strategy.ec.europa.eu/en/factpages/quick-facts-transparency-rules-ai-systems
+Pew Research Center (June 17, 2026): https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/
+Decrypt (Dec 22, 2026): https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai
+Reuters, via Biloxi Sun Herald (Dec 30, 2026): http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KBN3XZ1VV?channel=frL012
+
+Subscribe to AI Frontline for more AI news and what it means for you.
+
+#AI #2026Review #AI2027 #AIFrontline

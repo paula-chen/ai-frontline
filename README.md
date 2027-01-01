@@ -1,10 +1,10 @@
 # ai-frontline — AI Frontline YouTube channel
 
-Private repository for Paula's AI Frontline channel (AIfrontline, "AI Frontiers"): the channel plan, the automation plan, scripts, and upload text. Text only; videos, audio, and thumbnails stay off GitHub.
+Private repository for Paula's AI Frontline channel (AIfrontline, "AI Frontiers"): the channel plan, the automation plan, scripts, and upload text. Scripts, text, build code, and small final thumbnails. Videos and audio stay off GitHub.
 
 It is separate from `my-life-os` on purpose: a future automation server's access token for this repo can never reach Paula's life data.
 
-Built Dec 30, 2026. Nothing has been pushed to GitHub yet.
+Built Dec 30, 2026. First pushed to GitHub Dec 30, 2026. Last updated Jan 1, 2027.
 
 ## Layout
 | Path | What it is |
@@ -18,21 +18,26 @@ Built Dec 30, 2026. Nothing has been pushed to GitHub yet.
 | [sources/deep-dive-topics-done.md](sources/deep-dive-topics-done.md) | Done-list so deep-dive topics are never repeated |
 | [templates/sources-provenance-template.md](templates/sources-provenance-template.md) | Source and provenance record for each video |
 | [templates/opinion-note-template.md](templates/opinion-note-template.md) | Paula's weekly opinion note (her own words only) |
+| [year-review-2026/](year-review-2026/README.md) | 2026 AI year review and standalone 2027 predictions: design spec, scripts, build code, upload text, credits, final thumbnails, and [published videos](year-review-2026/PUBLISHED.md) |
+| [docs/video-workflow.md](docs/video-workflow.md) | Current video production rules (Jan 1, 2027) |
+| [docs/creator-rules.md](docs/creator-rules.md) | Viewer-first creator rules and lessons from Paula's corrections |
 
 ## Standing rules
 - Every video has an English and a Chinese version, and a saved editable script.
-- In videos: "I've been working in computer technology for over 40 years" (我在计算机技术领域工作了四十多年). Never "25 years."
+- Nothing about Paula herself in tech-news videos, titles, descriptions, thumbnails or badges (Dec 31, 2026). The line "I've been working in computer technology for over 40 years" (我在计算机技术领域工作了四十多年) belongs only in a self-introduction or the channel bio. Never "25 years."
 - Nothing is uploaded or published without Paula's review and approval.
+- Build the long video first, then cut Shorts from it. Get Paula's approval of the script, and never generate video until she clearly says to (Jan 1, 2027). See [video workflow](docs/video-workflow.md).
 - Scripts use Paula's opinions only as quotes or close paraphrases of her own words; never invent her experiences or views.
 - Sources on screen and in the description; real moving footage; no clickbait.
 - English videos currently publish automatically and are not in her voice; self-narration and the redesign moved to 2027.
-- Other video work is paused; 14 finished videos wait on Paula's upload-route decision.
+- Status on Dec 30, 2026 (historical): other video work was paused; 14 finished videos waited on Paula's upload-route decision. The 2026 review and 2027 predictions were published Dec 31, 2026–Jan 1, 2027.
 - The second channel (autobiography / daily journal) is on hold.
 
 ## Not included
-Media files (MP4, MP3, thumbnails), footage, production scripts/code, Zapier connection IDs, avatar/voice IDs, credentials, the channel ID and the channel's Google account email. Muse's original Genesis metadata files were left out because they carry the old "25 years" wording and the channel ID.
+Videos, audio, footage, old thumbnails, Zapier connection IDs, avatar/voice IDs, credentials, the channel ID and the channel's Google account email. Muse's original Genesis metadata files were left out because they carry the old "25 years" wording and the channel ID.
 
 ## Edits made in these copies (originals untouched)
 - `plan/channel-plan.md`: channel ID, Google account email and voice ID replaced with "[... kept offline]"; the playlist idea "25+ year tech career" changed to "40+ years in computer technology".
 - `scripts/deep-dive-ai-safety/deep-dive-ai-safety-zh-script.md`: the English subtitle on line 15 still said "more than twenty-five years"; changed to "I've been working in computer technology for over 40 years" to match the Chinese line above it.
 - `plan/wording-correction-40-years.md` is kept as the record of the fix and quotes the old wording on purpose.
+- year-review-2026/build/README.md: avatar and voice IDs replaced with "... kept offline" markers (Jan 1, 2027).

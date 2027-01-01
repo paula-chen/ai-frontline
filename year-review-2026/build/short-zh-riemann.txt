@@ -1,0 +1,16 @@
+TITLE
+同一天，两份黎曼猜想证明：一份有 AI 参与，一份完全由人类完成
+
+DESCRIPTION
+2026 年 11 月 20 日，困扰数学家一百六十多年的黎曼猜想，在同一天出现了两份声称解决它的证明。一份由数学家和 AI 合作完成，另一份完全由人类独立完成。AI 参与的那份已通过 Lean 系统的形式化验证，但数学家仍在努力理解它。
+
+想了解 2026 年 AI 的其他大事，欢迎关注 AI Frontline 的年度回顾。
+
+资料来源：
+Nature：https://www.nature.com/articles/d41586-026-03812-7
+Science：https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof
+
+本视频使用了我本人的 AI 数字形象和克隆声音。/ This video uses an AI avatar and a cloned version of my own voice.
+
+HASHTAGS
+#人工智能 #AI #黎曼猜想 #数学 #2026回顾 #AIFrontline #Shorts

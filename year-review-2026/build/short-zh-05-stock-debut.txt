@@ -1,0 +1,20 @@
+TITLE
+史上最大的一次股票上市，是一家 AI 公司。你的养老钱在里面吗？
+
+DESCRIPTION
+2026 年 11 月，开发 Claude 的 Anthropic 公司第一次把股票卖给公众。波士顿环球报称，这是史上最大的一次股票上市（公司公告说，总额约 935 亿美元）。很多养老账户买了指数基金，比如标普 500 或纳斯达克；指数基金就是一次买下很多大公司的一小部分。这些基金持有亚马逊、谷歌，而亚马逊和谷歌都是 Anthropic 的大投资者。所以就算你从来不买卖股票，AI 股票的涨跌也可能影响到你的养老钱。本期不构成投资建议。
+
+这说明了什么？
+1. AI 不只是科技新闻，它可能已经在你的养老钱里。
+2. 史上最大的上市，说明投资者看好 AI，但不代表你的养老钱就安全。
+3. 这不是买卖建议，只提醒你看看自己的养老钱，有多少押在大型科技股上。
+
+资料来源：
+Anthropic（2026 年 11 月 20 日）：https://www.anthropic.com/news/ipo-close
+波士顿环球报（2026 年 11 月 19 日）：https://www.bostonglobe.com/2026/11/19/business/anthropic-trading-nasdaq/
+R&D World（2026 年 12 月 30 日）：https://www.rdworldonline.com/ai-executives-predict-2027-breakout/
+
+想看完整的 2026 年 AI 十大最重要事件，欢迎订阅 AI Frontline。
+
+HASHTAGS
+#AI #人工智能 #养老钱 #AIFrontline #Shorts

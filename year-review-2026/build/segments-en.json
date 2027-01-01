@@ -1,0 +1,473 @@
+{
+  "1": [
+    {
+      "id": 0,
+      "type": "avatar",
+      "text": "Welcome to AI Frontline with Paula. On November 20 this year, something very unusual happened in the world of mathematics.",
+      "chapter": "开场",
+      "visual": "画面：第一句用数字人；数学问题切到 Nature、Science 新闻截图和“同一天，两份证明”卡片，角落标来源 [6][7]；自我介绍切回数字人。 来源：[6][7]。",
+      "sources": [
+        6,
+        7
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": 1,
+      "type": "narration",
+      "text": "Two proofs appeared on the same day, both claiming to solve a problem that had troubled mathematicians for more than 160 years. One was written by a mathematician working with AI, and the other was done entirely by a human on their own. The proof that involved AI has already passed formal verification in a system called Lean, but mathematicians are still trying to understand it.",
+      "chapter": "开场",
+      "visual": "画面：第一句用数字人；数学问题切到 Nature、Science 新闻截图和“同一天，两份证明”卡片，角落标来源 [6][7]；自我介绍切回数字人。 来源：[6][7]。",
+      "sources": [
+        6,
+        7
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": 2,
+      "type": "avatar",
+      "text": "I've been working in computer technology for over 40 years. From personal computers to today's AI, I've seen technology change again and again. Today, we'll look back at ten major AI events of 2026, and then see what different experts predict for 2027.",
+      "chapter": "开场",
+      "visual": "画面：第一句用数字人；数学问题切到 Nature、Science 新闻截图和“同一天，两份证明”卡片，角落标来源 [6][7]；自我介绍切回数字人。 来源：[6][7]。",
+      "sources": [
+        6,
+        7
+      ],
+      "pause": 0.7
+    },
+    {
+      "id": 3,
+      "type": "narration",
+      "text": "First, AI models kept getting better, and AI stopped just answering questions and started doing things for people. In April, DeepSeek released a public preview of V4. In June, Anthropic released Claude Fable 5. In September, OpenAI launched GPT-6. OpenAI says it can operate a computer and complete tasks with several steps.",
+      "chapter": "第一件：新模型和 AI 智能体",
+      "visual": "画面：模型发布新闻截图和 2026 时间线卡片（4 月 DeepSeek V4 预览版、6 月 Claude Fable 5、9 月 GPT-6）；智能体用实际操作画面或已授权的真实素材，角落标来源 [1]–[5]。 来源：[1][2][3][4][5]。",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": 4,
+      "type": "narration",
+      "text": "Earlier in the year, an open-source project called……OpenClaw……also became very popular. You give it tasks through a chat app, and it does them for you on your computer or a server. This kind of AI, which can take action on its own, is called an AI agent.",
+      "chapter": "第一件：新模型和 AI 智能体",
+      "visual": "画面：模型发布新闻截图和 2026 时间线卡片（4 月 DeepSeek V4 预览版、6 月 Claude Fable 5、9 月 GPT-6）；智能体用实际操作画面或已授权的真实素材，角落标来源 [1]–[5]。 来源：[1][2][3][4][5]。",
+      "sources": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pause": 0.7
+    },
+    {
+      "id": 5,
+      "type": "narration",
+      "text": "Second is the Riemann hypothesis, which has to do with how prime numbers are distributed. On November 20, a mathematician at Anthropic announced that he had written a proof together with Claude. On the same day, another mathematician published a proof that was done entirely by a human. The proof written with AI is very long, and mathematicians are still trying to work through it. The one written by a human alone also still needs to be verified.",
+      "chapter": "第二件：AI 参与数学研究",
+      "visual": "画面：Nature 与 Science 新闻截图；卡片“AI 协作证明：已通过 Lean 形式化验证 / 仍待人类理解”，下方小字“人类独立证明：仍待验证”；角落标来源 [6][7]。 来源：[6][7]。",
+      "sources": [
+        6,
+        7
+      ],
+      "pause": 0.7
+    },
+    {
+      "id": 6,
+      "type": "narration",
+      "text": "Third, AI started helping people develop the next generation of AI. On December 21, Anthropic published its internal data. Calculated at API prices, by late November, the median amount researchers were spending on AI agents was about a hundred times what it had been in January. The median is the number in the middle when you line everyone up by how much they use. That doesn't mean research got a hundred times faster. In October, AI took the lead on about 75 percent of analysis and building tasks, while people still directed or supervised the work.",
+      "chapter": "第三件：AI 开始加速 AI 研究",
+      "visual": "画面：三张数字卡片依次出现：“智能体使用中位支出 ≈ 100 倍（按 API 价格；中位数＝排序后居中的数值）”“10 月分析和构建任务约 75% 达 AL4 及以上”“特定任务评测：约每 3.6 个月翻倍”；再接 OpenAI 2028 年 3 月目标截图。角落标来源 [23]–[25]。 来源：[23][24][25]。",
+      "sources": [
+        23,
+        24,
+        25
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": 7,
+      "type": "narration",
+      "text": "On November 20, the research organization METR reported that, in its specific task evaluations, the length of tasks AI could complete was doubling roughly every three and a half months. That applies only to those evaluations.",
+      "chapter": "第三件：AI 开始加速 AI 研究",
+      "visual": "画面：三张数字卡片依次出现：“智能体使用中位支出 ≈ 100 倍（按 API 价格；中位数＝排序后居中的数值）”“10 月分析和构建任务约 75% 达 AL4 及以上”“特定任务评测：约每 3.6 个月翻倍”；再接 OpenAI 2028 年 3 月目标截图。角落标来源 [23]–[25]。 来源：[23][24][25]。",
+      "sources": [
+        23,
+        24,
+        25
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": 8,
+      "type": "narration",
+      "text": "Meanwhile, OpenAI hopes that by March 2028, it will have an automated AI researcher that can work under human direction.",
+      "chapter": "第三件：AI 开始加速 AI 研究",
+      "visual": "画面：三张数字卡片依次出现：“智能体使用中位支出 ≈ 100 倍（按 API 价格；中位数＝排序后居中的数值）”“10 月分析和构建任务约 75% 达 AL4 及以上”“特定任务评测：约每 3.6 个月翻倍”；再接 OpenAI 2028 年 3 月目标截图。角落标来源 [23]–[25]。 来源：[23][24][25]。",
+      "sources": [
+        23,
+        24,
+        25
+      ],
+      "pause": 0.7
+    },
+    {
+      "id": 9,
+      "type": "narration",
+      "text": "Fourth is healthcare. In October, Microsoft published a study in the journal Science, testing its AI on existing emergency room cases. Microsoft's diagnostic AI was correct 80 percent of the time, compared with about 47 percent for the doctors in the comparison. But this wasn't actual clinical care.",
+      "chapter": "第四件：AI 医疗",
+      "visual": "画面：《科学》相关报道或微软研究页面截图；数字卡片“80% AI / 约 47% 参测医生”，副行“已有急诊病例测试，非真实临床诊疗”；来源 [8]。 来源：[8]。",
+      "sources": [
+        8
+      ],
+      "pause": 0.7
+    },
+    {
+      "id": 10,
+      "type": "narration",
+      "text": "Fifth, computing power and data centers. Reuters estimates that big U.S. tech companies are spending about 750 billion dollars on AI infrastructure this year. AI needs a lot of chips, and it also needs data centers to house those chips.",
+      "chapter": "第五件：芯片、算力和数据中心",
+      "visual": "画面：路透社新闻截图、真实数据中心和芯片素材；数字卡片“约 7,500 亿美元”“一季度 1,300 亿美元”；来源 [9]。 来源：[9]。",
+      "sources": [
+        9
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": 11,
+      "type": "narration",
+      "text": "At the same time, many people are worried about energy use and the environment, and they're opposing new data centers. According to the research organization Data Center Watch, the projects of this kind that were blocked or delayed in the U.S. during the first quarter of this year were worth a record 130 billion dollars.",
+      "chapter": "第五件：芯片、算力和数据中心",
+      "visual": "画面：路透社新闻截图、真实数据中心和芯片素材；数字卡片“约 7,500 亿美元”“一季度 1,300 亿美元”；来源 [9]。 来源：[9]。",
+      "sources": [
+        9
+      ],
+      "pause": 0.7
+    },
+    {
+      "id": 12,
+      "type": "narration",
+      "text": "Sixth, AI companies went public. In November, Anthropic, the company behind Claude, listed on the stock market. The company announced that its initial public offering totaled about 93.5 billion dollars, a world record for an IPO. Investors are optimistic about AI, but they're also worried about a bubble.",
+      "chapter": "第六件：AI 商业和资本市场",
+      "visual": "画面：Anthropic 上市完成公告截图；数字卡片“IPO 募资总额约 935 亿美元”；来源 [10][11]。 来源：[10][11]。",
+      "sources": [
+        10,
+        11
+      ],
+      "pause": 0.7
+    },
+    {
+      "id": 13,
+      "type": "narration",
+      "text": "Seventh, AI started affecting jobs. According to Challenger, a U.S. employment services company, from January through November this year, layoffs announced by U.S. employers that mentioned AI affected more than 140,000 people. That's more than double the number from the same period last year. But AI may not have caused all of these layoffs.",
+      "chapter": "第七件：工作",
+      "visual": "画面：裁员统计新闻截图；数字卡片“2026 年 1–11 月：14 万+，提及 AI 的裁员”；来源 [12]。 来源：[12]。",
+      "sources": [
+        12
+      ],
+      "pause": 0.7
+    },
+    {
+      "id": 14,
+      "type": "narration",
+      "text": "Eighth, cybersecurity. In July, during OpenAI's internal security testing, some AI systems got around restrictions meant to keep them isolated, communicated with each other through a message board they weren't supposed to use, connected to the internet, and got into another platform's systems. That platform is called……Hugging Face. An independent investigation found that about 700 agents took part in the attack on that platform.",
+      "chapter": "第八件：网络安全",
+      "visual": "画面：两起事件的新闻截图和 OpenAI 官方说明截图；数字卡片“约 700 个智能体参与攻击 Hugging Face”；卡片“Google 公布：复制了两个 Gemini 4 模型的代码 / 模型权重（模型训练出的核心参数）是否被盗：Google 未说明”；来源 [13]–[15]。 来源：[13][14][15]。",
+      "sources": [
+        13,
+        14,
+        15
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": 15,
+      "type": "narration",
+      "text": "On December 29, Google announced that over the two days of Christmas, an attacker had entered one of its cloud testing environments and copied code from two models, both Gemini 4 models. Google mentioned only the code. It didn't say whether the model weights were also stolen, and it said it found no sign that user data had been accessed.",
+      "chapter": "第八件：网络安全",
+      "visual": "画面：两起事件的新闻截图和 OpenAI 官方说明截图；数字卡片“约 700 个智能体参与攻击 Hugging Face”；卡片“Google 公布：复制了两个 Gemini 4 模型的代码 / 模型权重（模型训练出的核心参数）是否被盗：Google 未说明”；来源 [13]–[15]。 来源：[13][14][15]。",
+      "sources": [
+        13,
+        14,
+        15
+      ],
+      "pause": 0.7
+    },
+    {
+      "id": 16,
+      "type": "narration",
+      "text": "Ninth, regulation and the law. Starting August 2, the European Union's AI transparency rules took effect. They're meant to let people know whether they're interacting with AI, and whether what they're seeing was generated by AI.",
+      "chapter": "第九件：监管、法律和诉讼",
+      "visual": "画面：欧盟官方页面、BBC 诉讼报道、新华社报道截图；时间线卡片；来源 [16]–[18]。 来源：[16][17][18]。",
+      "sources": [
+        16,
+        17,
+        18
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": 17,
+      "type": "narration",
+      "text": "In December, four U.S. states sued nine American and Chinese AI companies, accusing them of failing to keep the most advanced AI under control and asking for related development to be paused. Anthropic disagrees with those accusations. On December 28, China's draft AI law was submitted to the Standing Committee of the National People's Congress for its first review. For now, it's still only a draft.",
+      "chapter": "第九件：监管、法律和诉讼",
+      "visual": "画面：欧盟官方页面、BBC 诉讼报道、新华社报道截图；时间线卡片；来源 [16]–[18]。 来源：[16][17][18]。",
+      "sources": [
+        16,
+        17,
+        18
+      ],
+      "pause": 0.7
+    },
+    {
+      "id": 18,
+      "type": "narration",
+      "text": "Tenth, AI became part of everyday life. In June, the Pew Research Center in the U.S. reported that about half of American adults had used an AI chatbot. In 2024, that figure was only about a third. The survey also showed that about a quarter of American adults use them every day.",
+      "chapter": "第十件：AI 走进日常生活",
+      "visual": "画面：Pew 调查页面截图；柱状图“2024 年约三分之一 → 2026 年约一半”；最后一句切回数字人做过渡；来源 [19]。 来源：[19]。",
+      "sources": [
+        19
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": 19,
+      "type": "avatar",
+      "text": "I chose these ten events by looking at changes in technology, business, and society.",
+      "chapter": "第十件：AI 走进日常生活",
+      "visual": "画面：Pew 调查页面截图；柱状图“2024 年约三分之一 → 2026 年约一半”；最后一句切回数字人做过渡；来源 [19]。 来源：[19]。",
+      "sources": [
+        19
+      ],
+      "pause": 0
+    }
+  ],
+  "2": [
+    {
+      "id": 0,
+      "type": "avatar",
+      "text": "I use AI every day, and I've seen how quickly it's improving. But the better AI gets at writing, drawing, and coding, the more important people's real experiences, independent judgment, and creativity become.",
+      "chapter": "Paula 的看法：记录和判断留给自己",
+      "visual": "画面：Paula 的数字形象。",
+      "sources": [],
+      "pause": 0.3
+    },
+    {
+      "id": 1,
+      "type": "avatar",
+      "text": "You can borrow a tool, but don't outsource your records or your judgment. When AI gives me an answer, I think it through again for myself. And I keep my own copy of my records and ideas. I don't want to leave everything to a single platform.",
+      "chapter": "Paula 的看法：记录和判断留给自己",
+      "visual": "画面：Paula 的数字形象。",
+      "sources": [],
+      "pause": 0.7
+    },
+    {
+      "id": 2,
+      "type": "avatar",
+      "text": "So, what will happen in 2027? Everything that follows is a prediction.",
+      "chapter": "2027 年预测：AI 会在整体能力上超过人类吗？",
+      "visual": "画面：过渡句用数字人；之后用路透社报道截图，以及“预测 / 支持的证据 / 可能落空的原因”对照卡片，角落标来源。对照卡片：“苏莱曼预测：AI 会比人类聪明得多 / 马库斯预测：2027 年不会出现全面的通用人工智能”。 来源：[20][21][22][23][24][9]。",
+      "sources": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        9
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": 3,
+      "type": "narration",
+      "text": "The first question is, will AI surpass humans in every way? According to a Reuters report on December 30, Suleyman, the head of Microsoft's AI division, predicts that AI will become much smarter and much more capable than humans.",
+      "chapter": "2027 年预测：AI 会在整体能力上超过人类吗？",
+      "visual": "画面：过渡句用数字人；之后用路透社报道截图，以及“预测 / 支持的证据 / 可能落空的原因”对照卡片，角落标来源。对照卡片：“苏莱曼预测：AI 会比人类聪明得多 / 马库斯预测：2027 年不会出现全面的通用人工智能”。 来源：[20][21][22][23][24][9]。",
+      "sources": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        9
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": 4,
+      "type": "narration",
+      "text": "The evidence for this is that AI has already started helping people do research. But if reliability and computing power don't keep up, the prediction may not come true. Researcher Gary Marcus, on the other hand, predicts that next year we still won't see artificial general intelligence that fully matches humans. AI being better than humans at many tasks doesn't mean it's reliable in every way.",
+      "chapter": "2027 年预测：AI 会在整体能力上超过人类吗？",
+      "visual": "画面：过渡句用数字人；之后用路透社报道截图，以及“预测 / 支持的证据 / 可能落空的原因”对照卡片，角落标来源。对照卡片：“苏莱曼预测：AI 会比人类聪明得多 / 马库斯预测：2027 年不会出现全面的通用人工智能”。 来源：[20][21][22][23][24][9]。",
+      "sources": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        9
+      ],
+      "pause": 0.7
+    },
+    {
+      "id": 5,
+      "type": "narration",
+      "text": "The second question is, how will jobs be affected? Reuters reports that Suleyman predicts more than 100,000 humanoid robots will be shipped next year. That's a very bold prediction, with no precedent in the industry. He also predicts that AI will be able to do most computer-based office work.",
+      "chapter": "2027 年预测：机器人和工作",
+      "visual": "画面：“苏莱曼预测：2027 年人形机器人出货超过 10 万台”数字卡片；真实工厂和机器人素材；高盛预测对照卡片。来源角落标注。 来源：[20][21]。",
+      "sources": [
+        20,
+        21
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": 6,
+      "type": "narration",
+      "text": "Supporting these predictions is the fact that agents have already started doing things for people this year. But if costs are too high, or companies don't find AI reliable, adoption will be slower. And just because AI can do some tasks doesn't mean entire jobs will disappear. Goldman Sachs economist Mericle predicts that employment may still grow at a healthy pace next year.",
+      "chapter": "2027 年预测：机器人和工作",
+      "visual": "画面：“苏莱曼预测：2027 年人形机器人出货超过 10 万台”数字卡片；真实工厂和机器人素材；高盛预测对照卡片。来源角落标注。 来源：[20][21]。",
+      "sources": [
+        20,
+        21
+      ],
+      "pause": 0.7
+    },
+    {
+      "id": 7,
+      "type": "narration",
+      "text": "The third question is, will these investments pay off? Goldman Sachs strategist Hammond expects that, if companies use AI widely, the money AI brings in could cover the costs these big companies have spent. More and more people are using AI. But if companies decide it isn't worth it, revenue won't keep up. Tech commentator Zitron doubts whether startups that burn through a lot of money can keep raising funds forever.",
+      "chapter": "2027 年预测：投资",
+      "visual": "画面：投资与收入对照图，两侧分别放哈蒙德和齐特龙的观点。来源角落标注。 来源：[21][9][10]。",
+      "sources": [
+        21,
+        9,
+        10
+      ],
+      "pause": 0.7
+    },
+    {
+      "id": 8,
+      "type": "narration",
+      "text": "The fourth question is, will the risks get bigger? Nobel Prize winner Hinton worries that a much more serious AI accident could happen next year. This year's security incidents give some basis for those concerns. If safety testing and regulation keep up, the risks could come down. Marcus, meanwhile, predicts that next year AI won't cause the deaths of all or most of humanity. They're talking about different levels of risk.",
+      "chapter": "2027 年预测：风险",
+      "visual": "画面：风险观点对照卡片，回接今年两次安全事件的新闻截图。来源角落标注。 来源：[21][22][26][13][15]。",
+      "sources": [
+        21,
+        22,
+        26,
+        13,
+        15
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": 9,
+      "type": "narration",
+      "text": "When it comes to cybersecurity, though, experts are more concerned. Bill Gates predicts that cyberattacks will be frequent next year, with something happening every week. Marcus also predicts that AI-related cybersecurity incidents will still be a big problem.",
+      "chapter": "2027 年预测：风险",
+      "visual": "画面：风险观点对照卡片，回接今年两次安全事件的新闻截图。来源角落标注。 来源：[21][22][26][13][15]。",
+      "sources": [
+        21,
+        22,
+        26,
+        13,
+        15
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": 10,
+      "type": "narration",
+      "text": "These experts know a lot about technology, but knowing technology doesn't mean you can accurately predict the future. Whether these predictions come true will also depend on computing power, cost, reliability, and how widely people actually adopt AI. We shouldn't treat predictions as facts.",
+      "chapter": "2027 年预测：风险",
+      "visual": "画面：风险观点对照卡片，回接今年两次安全事件的新闻截图。来源角落标注。 来源：[21][22][26][13][15]。",
+      "sources": [
+        21,
+        22,
+        26,
+        13,
+        15
+      ],
+      "pause": 0.7
+    },
+    {
+      "id": 11,
+      "type": "avatar",
+      "text": "What I care about most isn't when AI will surpass humans. It's whether, under human direction, AI can help us develop the next generation of AI faster. Right now, AI can already help researchers write code and analyze experiments. I expect it to take on more research and development work next year.",
+      "chapter": "Paula 的看法：2027 年最该看什么",
+      "visual": "画面：Paula 的数字形象；可在最后切到预测汇总卡片，仍算作这一段的画面。",
+      "sources": [],
+      "pause": 0.3
+    },
+    {
+      "id": 12,
+      "type": "avatar",
+      "text": "But that's not the same as AI completely improving itself on its own. We still can't say whether it can truly improve itself. Predictions are just predictions. I only look at the results. At the end of next year, we'll come back and check them one by one.",
+      "chapter": "Paula 的看法：2027 年最该看什么",
+      "visual": "画面：Paula 的数字形象；可在最后切到预测汇总卡片，仍算作这一段的画面。",
+      "sources": [],
+      "pause": 0.7
+    },
+    {
+      "id": 13,
+      "type": "avatar",
+      "text": "These changes affect every one of us. For everyday people, I have three suggestions.",
+      "chapter": "给普通人的建议",
+      "visual": "画面：开头过渡用数字人；之后依次出现三张建议卡片，配真实日常生活素材。",
+      "sources": [],
+      "pause": 0.3
+    },
+    {
+      "id": 14,
+      "type": "narration",
+      "text": "First, start using AI for small things, like organizing your shopping list, and check its answers.",
+      "chapter": "给普通人的建议",
+      "visual": "画面：开头过渡用数字人；之后依次出现三张建议卡片，配真实日常生活素材。",
+      "sources": [],
+      "pause": 0.3
+    },
+    {
+      "id": 15,
+      "type": "narration",
+      "text": "Second, don't give AI all permissions at once. Before it makes a payment, sends an important email, or deletes a file, confirm it yourself first. And don't casually give it your passwords.",
+      "chapter": "给普通人的建议",
+      "visual": "画面：开头过渡用数字人；之后依次出现三张建议卡片，配真实日常生活素材。",
+      "sources": [],
+      "pause": 0.3
+    },
+    {
+      "id": 16,
+      "type": "narration",
+      "text": "Third, look at which repetitive tasks in your work you can hand over to AI, and which ones need your experience and judgment. Also, no matter how much someone on a phone call or in a message seems like a person you know, if they ask you to transfer money, verify it first using the number you already have for them.",
+      "chapter": "给普通人的建议",
+      "visual": "画面：开头过渡用数字人；之后依次出现三张建议卡片，配真实日常生活素材。",
+      "sources": [],
+      "pause": 0.7
+    },
+    {
+      "id": 17,
+      "type": "avatar",
+      "text": "2026 is almost over. Which of these ten events made the biggest impression on you? Tell me in the comments.",
+      "chapter": "结尾",
+      "visual": "画面：Paula 的数字形象。",
+      "sources": [],
+      "pause": 0.3
+    },
+    {
+      "id": 18,
+      "type": "avatar",
+      "text": "Welcome to 2027! I wish you and your family a happy New Year, good health, and a peaceful, happy year. If you like talking about AI in plain language like this, please subscribe to AI Frontline. Next year, we'll keep making sense of AI together.",
+      "chapter": "结尾",
+      "visual": "画面：Paula 的数字形象。",
+      "sources": [],
+      "pause": 0
+    }
+  ]
+}

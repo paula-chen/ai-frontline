@@ -1,0 +1,15 @@
+2027 年会发生什么？路透社 2026 年 12 月 30 日报道，微软 AI 部门负责人苏莱曼预测：人形机器人出货超过十万台、AI 能完成大多数办公室电脑工作、可能发生严重的 AI 失控事件、医疗会有重大突破。我们逐条看它为什么可能实现、为什么可能落空，以及普通人现在可以做什么。
+
+这说明了什么？
+1. 从小事开始用 AI，并且检查它的答案。
+2. 别把所有权限一下子交给 AI。付款、重要邮件、删除文件，自己先确认。
+3. 电话或消息里只要让你转账，就用原来的号码打回去核实。
+
+资料来源：
+路透社，经 Biloxi Sun Herald 转载（2026 年 12 月 30 日）：http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KBN3XZ1VV?channel=frL012
+R&D World（2026 年 12 月 30 日）：https://www.rdworldonline.com/ai-executives-predict-2027-breakout/
+波士顿环球报（2026 年 12 月 29 日）：https://www.bostonglobe.com/2026/12/29/opinion/ai-2027-predictions-artifiical-intelligence/
+
+想每天了解 AI 新闻，以及它和你的关系，欢迎订阅 AI Frontline。
+
+#AI #人工智能 #2027预测 #AIFrontline
