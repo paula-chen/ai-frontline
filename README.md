@@ -1,8 +1,8 @@
 # ai-frontline — AI Frontline YouTube channel
 
-Private repository for Paula's AI Frontline channel (AIfrontline, "AI Frontiers"): the channel plan, the automation plan, scripts, and upload text. Scripts, text, build code, and small final thumbnails. Videos and audio stay off GitHub.
+**This repository is PUBLIC by design**, so the free versions of ChatGPT and Gemini can review it. It is for Paula's AI Frontline channel (AIfrontline, "AI Frontiers"): the channel plan, the automation plan, scripts, and upload text. Scripts, text, build code, and small final thumbnails. Videos and audio stay off GitHub.
 
-It is separate from `my-life-os` on purpose: a future automation server's access token for this repo can never reach Paula's life data.
+Private material lives elsewhere, in a separate private repository (`my-life-os`). Never commit personal information, credentials, or avatar and voice IDs here. Start with [AGENTS.md](AGENTS.md).
 
 Built Dec 30, 2026. First pushed to GitHub Dec 30, 2026. Last updated Jan 1, 2027.
 
@@ -19,6 +19,9 @@ Built Dec 30, 2026. First pushed to GitHub Dec 30, 2026. Last updated Jan 1, 202
 | [templates/sources-provenance-template.md](templates/sources-provenance-template.md) | Source and provenance record for each video |
 | [templates/opinion-note-template.md](templates/opinion-note-template.md) | Paula's weekly opinion note (her own words only) |
 | [year-review-2026/](year-review-2026/README.md) | 2026 AI year review and standalone 2027 predictions: design spec, scripts, build code, upload text, credits, final thumbnails, and [published videos](year-review-2026/PUBLISHED.md) |
+| [AGENTS.md](AGENTS.md) | Start-here instructions for any AI operator |
+| [docs/handover-from-grok.md](docs/handover-from-grok.md) | How production actually ran, with verified, planned, and experimental steps labeled |
+| [docs/decision-check.md](docs/decision-check.md) | General three-step procedure for reviewing a decision |
 | [docs/video-workflow.md](docs/video-workflow.md) | Current video production rules (Jan 1, 2027) |
 | [docs/creator-rules.md](docs/creator-rules.md) | Viewer-first creator rules and lessons from Paula's corrections |
 

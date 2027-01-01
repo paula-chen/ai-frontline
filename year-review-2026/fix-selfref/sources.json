@@ -1,0 +1,106 @@
+{
+ "en": {
+  "1": [
+   "Nature: https://www.nature.com/articles/d41586-026-03812-7",
+   "Science: https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof"
+  ],
+  "2": [
+   "Anthropic data (Dec 21, 2026), via MLQ.ai: https://mlq.ai/news/anthropic-says-ai-agent-spend-per-researcher-grew-100x-in-2026-as-code-output-hit-150x/",
+   "METR (Nov 20, 2026): https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+   "OpenAI (Sept 6, 2026): https://openai.com/index/research-acceleration-view-inside-openai/"
+  ],
+  "3": [
+   "In October 2026, Microsoft published a study in Science: its diagnostic AI got about 80% of past ER cases right, versus about 47% for doctors. But these were past cases, not real patients. What this means: 1) AI can catch what a tired doctor might miss. 2) The best doctors of the future will use AI. 3) Use AI to prepare your questions before your visit, but the final call is your doctor's. Source: https://microsoft.ai/news/building-medical-superintelligence/ . Subscribe to AI Frontline for the rest of the 2026 top 10."
+  ],
+  "4": [
+   "Reuters, via Khaleej Times (Dec 29, 2026): https://www.khaleejtimes.com/world/ai-2026-major-breakthroughs-risks-rising-public-concerns"
+  ],
+  "5": [
+   "Anthropic (Nov 20, 2026): https://www.anthropic.com/news/ipo-close",
+   "The Boston Globe (Nov 19, 2026): https://www.bostonglobe.com/2026/11/19/business/anthropic-trading-nasdaq/",
+   "R&D World (Dec 30, 2026): https://www.rdworldonline.com/ai-executives-predict-2027-breakout/"
+  ],
+  "6": [
+   "CFO Dive on Challenger data (Dec 3, 2026): https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+   "Reuters, via Biloxi Sun Herald (Dec 30, 2026): http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KBN3XZ1VV?channel=frL012",
+   "R&D World (Dec 30, 2026): https://www.rdworldonline.com/ai-executives-predict-2027-breakout/"
+  ],
+  "7": [
+   "OpenAI (Aug 26, 2026): https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+   "METR investigation (Aug 26, 2026): https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+   "The Decoder (Dec 29, 2026): https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+   "The Independent, Bill Gates (Dec 11, 2026): https://www.independent.co.uk/tech/bill-gates-ai-hack-every-week-2027-b3101106.html"
+  ],
+  "8": [
+   "European Commission (Aug 2, 2026): https://digital-strategy.ec.europa.eu/en/factpages/quick-facts-transparency-rules-ai-systems",
+   "BBC News (Dec 16, 2026): https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+   "Xinhua, via The Paper (Dec 28, 2026): https://www.thepaper.cn/newsDetail_forward_34800632"
+  ],
+  "9": [
+   "Pew Research Center (June 17, 2026): https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/"
+  ],
+  "10": [
+   "DeepSeek (April 24, 2026): https://api-docs.deepseek.com/news/news260424/",
+   "The Verge (June 9, 2026): https://www.theverge.com/news/946725/anthropic-releases-claude-fable-5-mythos",
+   "9to5Mac (Sept 4, 2026): https://9to5mac.com/2026/09/04/openai-releasing-major-upgrade-to-chatgpt-and-codex-with-gpt-6-astra-details-here/",
+   "Decrypt (Dec 22, 2026): https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai"
+  ],
+  "11": [
+   "Reuters, via Biloxi Sun Herald (Dec 30, 2026): http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KBN3XZ1VV?channel=frL012",
+   "R&D World (Dec 30, 2026): https://www.rdworldonline.com/ai-executives-predict-2027-breakout/",
+   "The Boston Globe (Dec 29, 2026): https://www.bostonglobe.com/2026/12/29/opinion/ai-2027-predictions-artifiical-intelligence/"
+  ]
+ },
+ "zh": {
+  "1": [
+   "Nature：https://www.nature.com/articles/d41586-026-03812-7",
+   "Science：https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof"
+  ],
+  "2": [
+   "Anthropic 数据（2026 年 12 月 21 日，MLQ.ai 转述）：https://mlq.ai/news/anthropic-says-ai-agent-spend-per-researcher-grew-100x-in-2026-as-code-output-hit-150x/",
+   "METR（2026 年 11 月 20 日）：https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+   "OpenAI 自动化 AI 研究员目标（2026 年 9 月 6 日）：https://openai.com/index/research-acceleration-view-inside-openai/"
+  ],
+  "3": [
+   "微软 AI（2026 年 10 月 22 日）：https://microsoft.ai/news/building-medical-superintelligence/"
+  ],
+  "4": [
+   "路透社，经 Khaleej Times 转载（2026 年 12 月 29 日）：https://www.khaleejtimes.com/world/ai-2026-major-breakthroughs-risks-rising-public-concerns"
+  ],
+  "5": [
+   "Anthropic（2026 年 11 月 20 日）：https://www.anthropic.com/news/ipo-close",
+   "波士顿环球报（2026 年 11 月 19 日）：https://www.bostonglobe.com/2026/11/19/business/anthropic-trading-nasdaq/",
+   "R&D World（2026 年 12 月 30 日）：https://www.rdworldonline.com/ai-executives-predict-2027-breakout/"
+  ],
+  "6": [
+   "CFO Dive 报道 Challenger 数据（2026 年 12 月 3 日）：https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+   "路透社，经 Biloxi Sun Herald 转载（2026 年 12 月 30 日）：http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KBN3XZ1VV?channel=frL012",
+   "R&D World（2026 年 12 月 30 日）：https://www.rdworldonline.com/ai-executives-predict-2027-breakout/"
+  ],
+  "7": [
+   "OpenAI（2026 年 8 月 26 日）：https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+   "METR 调查（2026 年 8 月 26 日）：https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+   "The Decoder（2026 年 12 月 29 日）：https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+   "The Independent，比尔·盖茨（2026 年 12 月 11 日）：https://www.independent.co.uk/tech/bill-gates-ai-hack-every-week-2027-b3101106.html"
+  ],
+  "8": [
+   "欧盟委员会（2026 年 8 月 2 日）：https://digital-strategy.ec.europa.eu/en/factpages/quick-facts-transparency-rules-ai-systems",
+   "BBC News（2026 年 12 月 16 日）：https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+   "新华社，经澎湃新闻转载（2026 年 12 月 28 日）：https://www.thepaper.cn/newsDetail_forward_34800632"
+  ],
+  "9": [
+   "皮尤研究中心（2026 年 6 月 17 日）：https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/"
+  ],
+  "10": [
+   "DeepSeek（2026 年 4 月 24 日）：https://api-docs.deepseek.com/news/news260424/",
+   "The Verge（2026 年 6 月 9 日）：https://www.theverge.com/news/946725/anthropic-releases-claude-fable-5-mythos",
+   "9to5Mac（2026 年 9 月 4 日）：https://9to5mac.com/2026/09/04/openai-releasing-major-upgrade-to-chatgpt-and-codex-with-gpt-6-astra-details-here/",
+   "Decrypt（2026 年 12 月 22 日）：https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai"
+  ],
+  "11": [
+   "路透社，经 Biloxi Sun Herald 转载（2026 年 12 月 30 日）：http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KBN3XZ1VV?channel=frL012",
+   "R&D World（2026 年 12 月 30 日）：https://www.rdworldonline.com/ai-executives-predict-2027-breakout/",
+   "波士顿环球报（2026 年 12 月 29 日）：https://www.bostonglobe.com/2026/12/29/opinion/ai-2027-predictions-artifiical-intelligence/"
+  ]
+ }
+}

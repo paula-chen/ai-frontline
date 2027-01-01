@@ -13,7 +13,7 @@ secrets/
 *.pem
 *.key
 
-# media stays off GitHub, except small final thumbnails
+# media stays off GitHub, except small final thumbnails and their backgrounds
 *.mp4
 *.mov
 *.mp3
@@ -23,10 +23,15 @@ secrets/
 *.jpeg
 *.png
 !/year-review-2026/thumbnails/*.jpg
+!/year-review-2026/build/thumbnail-backgrounds/*.jpg
 *.srt
 *.vtt
 *.ass
 *.zip
+
+# local provider IDs
+config/ai-frontline-ids.local.json
+config/ai-frontline-ids.md
 
 # Python caches
 __pycache__/
